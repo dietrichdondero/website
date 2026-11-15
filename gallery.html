@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 
@@ -63,326 +63,164 @@
   <div class="container">
     <p class="breadcrumb"><a href="index.html">Home</a> / Gallery</p>
     <h1>Project Gallery</h1>
-    <p>A sample of the construction, renovation, and carpentry work we do across Calgary and the surrounding area.</p>
+    <p>Selected projects from across Calgary and the surrounding area, shown from start to finish.</p>
   </div>
 </section>
 
-<section class="section">
+<section class="section" style="padding-bottom:12px;">
   <div class="container">
+    <nav class="job-nav" aria-label="Jump to a project">
+      <a href="#mission-condo">Mission Condo</a>
+      <a href="#fireplace">Fireplace Feature</a>
+      <a href="#patio">Patio Forming &amp; Rebar</a>
+      <a href="#clubhouse">Golf Course Clubhouse</a>
+      <a href="#kitchen">Hawkwood Kitchen</a>
+    </nav>
+  </div>
+</section>
 
-    <div class="filter-bar">
-      <button class="filter-btn active" data-filter="all">All Projects</button>
-      <button class="filter-btn" data-filter="construction">Construction</button>
-      <button class="filter-btn" data-filter="renovation">Renovation</button>
-      <button class="filter-btn" data-filter="carpentry">Carpentry</button>
+<section class="section job" id="mission-condo">
+  <div class="container">
+    <div class="job-head">
+      <div>
+        <p class="eyebrow">Project 1</p>
+        <h2>Mission Condo</h2>
+        <p>A full condo renovation, from demolition and framing through flooring, stairs, and a finished kitchen and living space.</p>
+      </div>
     </div>
-
-    <div class="gallery-grid">
-
-      <div class="gallery-item" data-category="carpentry">
-        <div class="gallery-media">
-          <span class="gallery-tag">Carpentry</span>
-          <img src="fireplace-feature-01.jpg" alt="Rough framing for a custom fireplace feature wall">
-        </div>
-        <div class="gallery-body">
-          <h4>Fireplace Feature</h4>
-        </div>
-      </div>
-
-      <div class="gallery-item" data-category="carpentry">
-        <div class="gallery-media">
-          <span class="gallery-tag">Carpentry</span>
-          <img src="fireplace-feature-02.jpg" alt="Cement board backer installed over the fireplace framing">
-        </div>
-        <div class="gallery-body">
-          <h4>Fireplace Feature</h4>
-        </div>
-      </div>
-
-      <div class="gallery-item" data-category="carpentry">
-        <div class="gallery-media">
-          <span class="gallery-tag">Carpentry</span>
-          <img src="fireplace-feature-03.jpg" alt="Fireplace feature wall backer board with TV niche">
-        </div>
-        <div class="gallery-body">
-          <h4>Fireplace Feature</h4>
-        </div>
-      </div>
-
-      <div class="gallery-item" data-category="carpentry">
-        <div class="gallery-media">
-          <span class="gallery-tag">Carpentry</span>
-          <img src="fireplace-feature-04.jpg" alt="Finished stone fireplace feature wall with mounted TV">
-        </div>
-        <div class="gallery-body">
-          <h4>Fireplace Feature</h4>
-        </div>
-      </div>
-
-      <div class="gallery-item" data-category="renovation">
-        <div class="gallery-media">
-          <span class="gallery-tag">Renovation</span>
-          <img src="golf-course-clubhouse-01.jpg" alt="Golf course clubhouse hall before flooring renovation">
-        </div>
-        <div class="gallery-body">
-          <h4>Golf Course Clubhouse</h4>
-        </div>
-      </div>
-
-      <div class="gallery-item" data-category="renovation">
-        <div class="gallery-media">
-          <span class="gallery-tag">Renovation</span>
-          <img src="golf-course-clubhouse-02.jpg" alt="Subfloor prep during clubhouse flooring renovation">
-        </div>
-        <div class="gallery-body">
-          <h4>Golf Course Clubhouse</h4>
-        </div>
-      </div>
-
-      <div class="gallery-item" data-category="renovation">
-        <div class="gallery-media">
-          <span class="gallery-tag">Renovation</span>
-          <img src="golf-course-clubhouse-03.jpg" alt="New hardwood flooring installation in progress">
-        </div>
-        <div class="gallery-body">
-          <h4>Golf Course Clubhouse</h4>
-        </div>
-      </div>
-
-      <div class="gallery-item" data-category="renovation">
-        <div class="gallery-media">
-          <span class="gallery-tag">Renovation</span>
-          <img src="golf-course-clubhouse-04.jpg" alt="Finished hardwood flooring in the clubhouse hall">
-        </div>
-        <div class="gallery-body">
-          <h4>Golf Course Clubhouse</h4>
-        </div>
-      </div>
-
-      <div class="gallery-item" data-category="renovation">
-        <div class="gallery-media">
-          <span class="gallery-tag">Renovation</span>
-          <img src="golf-course-clubhouse-05.jpg" alt="Finished clubhouse lounge with new hardwood flooring">
-        </div>
-        <div class="gallery-body">
-          <h4>Golf Course Clubhouse</h4>
-        </div>
-      </div>
-
-      <div class="gallery-item" data-category="renovation">
-        <div class="gallery-media">
-          <span class="gallery-tag">Renovation</span>
-          <img src="golf-course-clubhouse-06.jpg" alt="Clubhouse dining hall ready for use after renovation">
-        </div>
-        <div class="gallery-body">
-          <h4>Golf Course Clubhouse</h4>
-        </div>
-      </div>
-
-      <div class="gallery-item" data-category="renovation">
-        <div class="gallery-media">
-          <span class="gallery-tag">Renovation</span>
-          <img src="hawkwood-kitchen-01.jpg" alt="Outdated kitchen before renovation">
-        </div>
-        <div class="gallery-body">
-          <h4>Hawkwood Kitchen</h4>
-        </div>
-      </div>
-
-      <div class="gallery-item" data-category="renovation">
-        <div class="gallery-media">
-          <span class="gallery-tag">Renovation</span>
-          <img src="hawkwood-kitchen-02.jpg" alt="Kitchen gutted down to the studs during renovation">
-        </div>
-        <div class="gallery-body">
-          <h4>Hawkwood Kitchen</h4>
-        </div>
-      </div>
-
-
-      <div class="gallery-item" data-category="construction">
-        <div class="gallery-media">
-          <span class="gallery-tag">Construction</span>
-          <img src="mission-condo-01.jpg" alt="Open loft framing during a full condo renovation">
-        </div>
-        <div class="gallery-body">
-          <h4>Mission Condo</h4>
-        </div>
-      </div>
-
-      <div class="gallery-item" data-category="construction">
-        <div class="gallery-media">
-          <span class="gallery-tag">Construction</span>
-          <img src="mission-condo-02.jpg" alt="Gutted room down to the subfloor">
-        </div>
-        <div class="gallery-body">
-          <h4>Mission Condo</h4>
-        </div>
-      </div>
-
-      <div class="gallery-item" data-category="construction">
-        <div class="gallery-media">
-          <span class="gallery-tag">Construction</span>
-          <img src="mission-condo-03.jpg" alt="Structural framing and drywall in progress">
-        </div>
-        <div class="gallery-body">
-          <h4>Mission Condo</h4>
-        </div>
-      </div>
-
-      <div class="gallery-item" data-category="carpentry">
-        <div class="gallery-media">
-          <span class="gallery-tag">Carpentry</span>
-          <img src="mission-condo-04.jpg" alt="Staircase and hardwood flooring installation">
-        </div>
-        <div class="gallery-body">
-          <h4>Mission Condo</h4>
-        </div>
-      </div>
-
-      <div class="gallery-item" data-category="carpentry">
-        <div class="gallery-media">
-          <span class="gallery-tag">Carpentry</span>
-          <img src="mission-condo-05.jpg" alt="Close-up of finished hardwood flooring">
-        </div>
-        <div class="gallery-body">
-          <h4>Mission Condo</h4>
-        </div>
-      </div>
-
-      <div class="gallery-item" data-category="carpentry">
-        <div class="gallery-media">
-          <span class="gallery-tag">Carpentry</span>
-          <img src="mission-condo-06.jpg" alt="Custom built-in shelving and cabinetry">
-        </div>
-        <div class="gallery-body">
-          <h4>Mission Condo</h4>
-        </div>
-      </div>
-
-      <div class="gallery-item" data-category="carpentry">
-        <div class="gallery-media">
-          <span class="gallery-tag">Carpentry</span>
-          <img src="mission-condo-07.jpg" alt="Finished staircase with wood treads and railing">
-        </div>
-        <div class="gallery-body">
-          <h4>Mission Condo</h4>
-        </div>
-      </div>
-
-      <div class="gallery-item" data-category="renovation">
-        <div class="gallery-media">
-          <span class="gallery-tag">Renovation</span>
-          <img src="mission-condo-08.jpg" alt="Custom kitchen cabinetry nearing completion">
-        </div>
-        <div class="gallery-body">
-          <h4>Mission Condo</h4>
-        </div>
-      </div>
-
-      <div class="gallery-item" data-category="renovation">
-        <div class="gallery-media">
-          <span class="gallery-tag">Renovation</span>
-          <img src="mission-condo-09.jpg" alt="Finished condo kitchen with custom cabinetry">
-        </div>
-        <div class="gallery-body">
-          <h4>Mission Condo</h4>
-        </div>
-      </div>
-
-      <div class="gallery-item" data-category="renovation">
-        <div class="gallery-media">
-          <span class="gallery-tag">Renovation</span>
-          <img src="mission-condo-10.jpg" alt="Finished living space with hardwood flooring">
-        </div>
-        <div class="gallery-body">
-          <h4>Mission Condo</h4>
-        </div>
-      </div>
-
-      <div class="gallery-item" data-category="renovation">
-        <div class="gallery-media">
-          <span class="gallery-tag">Renovation</span>
-          <img src="mission-condo-11.jpg" alt="Open-concept living and kitchen area after renovation">
-        </div>
-        <div class="gallery-body">
-          <h4>Mission Condo</h4>
-        </div>
-      </div>
-
-      <div class="gallery-item" data-category="carpentry">
-        <div class="gallery-media">
-          <span class="gallery-tag">Carpentry</span>
-          <img src="mission-condo-12.jpg" alt="Finished staircase viewed from above">
-        </div>
-        <div class="gallery-body">
-          <h4>Mission Condo</h4>
-        </div>
-      </div>
-
-      <div class="gallery-item" data-category="construction">
-        <div class="gallery-media">
-          <span class="gallery-tag">Construction</span>
-          <img src="patio-forming-rebar-01.jpg" alt="Concrete patio slab area before forming">
-        </div>
-        <div class="gallery-body">
-          <h4>Patio Forming &amp; Rebar Placement</h4>
-        </div>
-      </div>
-
-      <div class="gallery-item" data-category="construction">
-        <div class="gallery-media">
-          <span class="gallery-tag">Construction</span>
-          <img src="patio-forming-rebar-02.jpg" alt="Formwork and rebar placement underway">
-        </div>
-        <div class="gallery-body">
-          <h4>Patio Forming &amp; Rebar Placement</h4>
-        </div>
-      </div>
-
-      <div class="gallery-item" data-category="construction">
-        <div class="gallery-media">
-          <span class="gallery-tag">Construction</span>
-          <img src="patio-forming-rebar-03.jpg" alt="Rebar grid takes shape within the formwork">
-        </div>
-        <div class="gallery-body">
-          <h4>Patio Forming &amp; Rebar Placement</h4>
-        </div>
-      </div>
-
-      <div class="gallery-item" data-category="construction">
-        <div class="gallery-media">
-          <span class="gallery-tag">Construction</span>
-          <img src="patio-forming-rebar-04.jpg" alt="Close-up of the rebar grid before the pour">
-        </div>
-        <div class="gallery-body">
-          <h4>Patio Forming &amp; Rebar Placement</h4>
-        </div>
-      </div>
-
-      <div class="gallery-item" data-category="construction">
-        <div class="gallery-media">
-          <span class="gallery-tag">Construction</span>
-          <img src="patio-forming-rebar-05.jpg" alt="Finished covered patio with poured concrete slab">
-        </div>
-        <div class="gallery-body">
-          <h4>Patio Forming &amp; Rebar Placement</h4>
-        </div>
-      </div>
-
+    <div class="job-photos">
+      <figure class="job-photo" style="--ar:1.333">
+        <img src="mission-condo-01.jpg" alt="Open framing during the condo renovation" loading="lazy" width="1920" height="1440">
+        <figcaption><span class="step-no">1</span>Demolition and framing</figcaption>
+      </figure>
+      <figure class="job-photo" style="--ar:1.333">
+        <img src="mission-condo-03.jpg" alt="Drywall and structural framing in progress" loading="lazy" width="1920" height="1440">
+        <figcaption><span class="step-no">2</span>Drywall</figcaption>
+      </figure>
+      <figure class="job-photo" style="--ar:0.75">
+        <img src="mission-condo-04.jpg" alt="Hardwood flooring going in beside the staircase" loading="lazy" width="1440" height="1920">
+        <figcaption><span class="step-no">3</span>Flooring</figcaption>
+      </figure>
+      <figure class="job-photo" style="--ar:0.75">
+        <img src="mission-condo-07.jpg" alt="Wood staircase installed" loading="lazy" width="1440" height="1920">
+        <figcaption><span class="step-no">4</span>Staircase</figcaption>
+      </figure>
+      <figure class="job-photo" style="--ar:0.75">
+        <img src="mission-condo-08.jpg" alt="Finished kitchen with island and hardwood floors" loading="lazy" width="1440" height="1920">
+        <figcaption><span class="step-no">5</span>Kitchen</figcaption>
+      </figure>
+      <figure class="job-photo" style="--ar:0.75">
+        <img src="mission-condo-10.jpg" alt="Finished open living space with new hardwood floors" loading="lazy" width="1440" height="1920">
+        <figcaption><span class="step-no">6</span>Finished living space</figcaption>
+      </figure>
     </div>
   </div>
 </section>
 
-<section class="cta-band">
+<section class="section section--cream2 job" id="fireplace">
   <div class="container">
-    <div>
-      <h2>Like what you see?</h2>
-      <p>Let's talk about bringing this level of work to your project.</p>
+    <div class="job-head">
+      <div>
+        <p class="eyebrow">Project 2</p>
+        <h2>Fireplace Feature</h2>
+        <p>A built-in fireplace feature wall, from framing to the finished stone surround.</p>
+      </div>
     </div>
-    <div style="display:flex; gap:14px; flex-wrap:wrap;">
-      <a href="contact.html" class="btn" style="background:var(--color-charcoal); color:var(--color-text-light); border-color:var(--color-charcoal);">Request a Quote</a>
-      <a href="tel:14039983971" class="btn btn-outline-dark">Call 403-998-3971</a>
+    <div class="job-photos">
+      <figure class="job-photo" style="--ar:0.75">
+        <img src="fireplace-feature-01.jpg" alt="Wood framing for the fireplace feature wall" loading="lazy" width="1440" height="1920">
+        <figcaption><span class="step-no">1</span>Framing</figcaption>
+      </figure>
+      <figure class="job-photo" style="--ar:0.75">
+        <img src="fireplace-feature-02.jpg" alt="Cement board installed on the fireplace frame" loading="lazy" width="1440" height="1920">
+        <figcaption><span class="step-no">2</span>Cement board</figcaption>
+      </figure>
+      <figure class="job-photo" style="--ar:0.75">
+        <img src="fireplace-feature-04.jpg" alt="Finished stone fireplace wall with mounted TV" loading="lazy" width="1440" height="1920">
+        <figcaption><span class="step-no">3</span>Finished</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section job" id="patio">
+  <div class="container">
+    <div class="job-head">
+      <div>
+        <p class="eyebrow">Project 3</p>
+        <h2>Patio Forming &amp; Rebar</h2>
+        <p>Preparing a covered patio for concrete: gravel base, formwork, and rebar.</p>
+      </div>
+    </div>
+    <div class="job-photos">
+      <figure class="job-photo" style="--ar:1.333">
+        <img src="patio-forming-rebar-05.jpg" alt="Gravel base under the covered patio" loading="lazy" width="1920" height="1440">
+        <figcaption><span class="step-no">1</span>Gravel base</figcaption>
+      </figure>
+      <figure class="job-photo" style="--ar:1.333">
+        <img src="patio-forming-rebar-02.jpg" alt="Wood forms set around the patio area" loading="lazy" width="1920" height="1440">
+        <figcaption><span class="step-no">2</span>Formwork</figcaption>
+      </figure>
+      <figure class="job-photo" style="--ar:1.333">
+        <img src="patio-forming-rebar-03.jpg" alt="Rebar grid laid inside the forms" loading="lazy" width="1920" height="1440">
+        <figcaption><span class="step-no">3</span>Rebar</figcaption>
+      </figure>
+      <figure class="job-photo" style="--ar:1.333">
+        <img src="patio-forming-rebar-04.jpg" alt="Completed rebar grid across the patio slab" loading="lazy" width="1920" height="1440">
+        <figcaption><span class="step-no">4</span>Rebar in place</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section section--cream2 job" id="clubhouse">
+  <div class="container">
+    <div class="job-head">
+      <div>
+        <p class="eyebrow">Project 4</p>
+        <h2>Golf Course Clubhouse</h2>
+        <p>Refinishing the hardwood floors in a clubhouse dining hall.</p>
+      </div>
+    </div>
+    <div class="job-photos">
+      <figure class="job-photo" style="--ar:1.0">
+        <img src="golf-course-clubhouse-01.jpg" alt="Clubhouse floor before refinishing" loading="lazy" width="1080" height="1080">
+        <figcaption><span class="step-no">1</span>Before</figcaption>
+      </figure>
+      <figure class="job-photo" style="--ar:1.0">
+        <img src="golf-course-clubhouse-02.jpg" alt="Clubhouse floor stripped back" loading="lazy" width="1080" height="1080">
+        <figcaption><span class="step-no">2</span>Floor stripped</figcaption>
+      </figure>
+      <figure class="job-photo" style="--ar:1.333">
+        <img src="golf-course-clubhouse-04.jpg" alt="Refinished hardwood floor in the clubhouse" loading="lazy" width="1440" height="1080">
+        <figcaption><span class="step-no">3</span>Refinished floor</figcaption>
+      </figure>
+      <figure class="job-photo" style="--ar:1.5">
+        <img src="golf-course-clubhouse-06.jpg" alt="Finished clubhouse dining hall with tables set up" loading="lazy" width="960" height="640">
+        <figcaption><span class="step-no">4</span>Finished dining hall</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section job" id="kitchen">
+  <div class="container">
+    <div class="job-head">
+      <div>
+        <p class="eyebrow">Project 5</p>
+        <h2>Hawkwood Kitchen</h2>
+        <p>A kitchen renovation: the original kitchen and the demolition stage.</p>
+      </div>
+    </div>
+    <div class="job-photos">
+      <figure class="job-photo" style="--ar:0.75">
+        <img src="hawkwood-kitchen-01.jpg" alt="Original kitchen before renovation" loading="lazy" width="1440" height="1920">
+        <figcaption><span class="step-no">1</span>Before</figcaption>
+      </figure>
+      <figure class="job-photo" style="--ar:1.333">
+        <img src="hawkwood-kitchen-02.jpg" alt="Kitchen gutted down to the studs" loading="lazy" width="1920" height="1440">
+        <figcaption><span class="step-no">2</span>Demolition</figcaption>
+      </figure>
     </div>
   </div>
 </section>
