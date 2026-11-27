@@ -1145,3 +1145,7 @@ ul {
   .job-photo { flex: 1 1 100%; }
   .job-photo img { width: 100%; height: auto; }
 }
+
+/* BBB seal in footer */
+.footer-brand .bbb-seal{margin-top:18px}
+.footer-brand .bbb-seal img{display:block;height:auto;width:200px;max-width:100%;margin:0}
