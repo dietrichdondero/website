@@ -1149,3 +1149,4 @@ ul {
 /* BBB seal in footer */
 .footer-brand .bbb-seal{margin-top:18px}
 .footer-brand .bbb-seal img{display:block;height:auto;width:200px;max-width:100%;margin:0}
+.footer-brand .bbb-seal a{display:inline-block;background:#fff;padding:8px 10px;border-radius:6px;line-height:0}
